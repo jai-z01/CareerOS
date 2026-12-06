@@ -25,3 +25,6 @@ coverage/
 *.db
 *.sqlite*
 
+# Local application document storage
+apps/api/storage/
+

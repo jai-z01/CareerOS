@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -12,6 +14,8 @@ class Settings(BaseSettings):
     database_url: str = (
         "postgresql+psycopg://careeros:change-me@127.0.0.1:5432/careeros"
     )
+    document_storage_path: Path = Path("storage/documents")
+    max_upload_bytes: int = 10 * 1024 * 1024
     cors_origins: list[str] = [
         "http://127.0.0.1:3000",
         "http://localhost:3000",
@@ -19,4 +23,3 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
-

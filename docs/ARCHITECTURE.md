@@ -89,6 +89,15 @@ MCP tools are introduced only after their underlying business services work. Too
 - Limit agent execution and external tool calls.
 - Record consequential actions in auditable domain events.
 
+## Current Career Intelligence foundation
+
+Career document uploads enter through FastAPI and are stored outside the
+relational database in a configured local directory. A source document row
+preserves workspace ownership, file metadata, content digest, processing status,
+and extracted text. PDF, DOCX, and TXT parsing is isolated behind a document
+extraction service so future OCR or structured extraction can replace or extend
+it without changing API contracts.
+
 ## Deployment
 
 Docker Compose runs PostgreSQL, pgvector, FastAPI, and Next.js locally. Cloud deployment can later move Next.js to Vercel, FastAPI and workers to persistent containers, PostgreSQL to a managed pgvector-compatible service, and files to object storage.

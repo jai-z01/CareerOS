@@ -51,6 +51,18 @@ Git operations are intentionally left to the user.
 5. Outreach
 6. Evaluation and hardening
 
+## Current progress
+
+Phase 0 is complete: repository, FastAPI, Next.js, Docker, PostgreSQL, pgvector,
+SQLAlchemy, Alembic, and frontend/backend health integration are implemented.
+
+Career Intelligence milestone 1A is complete: workspace-scoped source document
+storage, PDF/DOCX/TXT text extraction, upload validation, document listing,
+backend tests, and a dashboard upload interface are implemented.
+
+Next milestone: structured career record extraction and verification. This must
+remain evidence-backed and must not convert suggestions into verified facts.
+
 ## Verification expectations
 
 Each milestone must include:
